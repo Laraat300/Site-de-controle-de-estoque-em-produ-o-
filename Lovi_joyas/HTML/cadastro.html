@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar produto</title>
+    <link rel="stylesheet" href="/CSS/styleCad.css">
+
+</head>
+<body>
+    <center class="tudo">
+        <header>
+            <ul>
+                <li><a href="index.html"><Button><img src="/img/Seta.png" alt=""></Button></a></li>
+                <li><h1>Cadastrar produto</h1></li>
+            </ul>
+        </header>
+        <main>
+            <form action="">
+                    <label for="codigo">Código do produto</label><br>
+                    <input type="text" id="codigo" placeholder="Digite o código do produto"><br><br>
+                    <label for="descricao">Descrição do produto</label><br>
+                    <textarea id="descricao" rows="4" cols="10" placeholder="Escreva a descrição do produto"></textarea><br><br>
+                    <label for="nome">Nome do produto</label><br>
+                    <input type="text" id="nome" placeholder="Digite o nome do produto"><br><br>
+                    <label for="categoria">Categoria</label><br>
+                    <input type="text" id="categoria"  placeholder="Digte a categoria do produto"><br><br>
+                    <label for="estoque">Estoque</label><br>
+                    <input type="text" id="estoque"  placeholder="Digite a quantidade de produto"><br><br>
+                    <label for="valor">Valor de venda</label><br>
+                    <input type="number" id="valor"  placeholder="Digite o valor do produto"><br><br>
+                    <label for="imgProduto">Adicionar imagem: </label><br>
+                    <input type="file" id="imagem" placeholder=""><br><br>
+            </form>
+
+            <button onclick="confirmar()" id="confirm">Confirmar</button>
+            <button>Cancelar</button>
+        </main>
+    </center>
+</body>
+<script src="/js/script.js"></script>
+</html>

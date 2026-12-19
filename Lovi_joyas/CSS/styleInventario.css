@@ -1,0 +1,34 @@
+ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 10px;
+}
+body{
+    padding-left: 45rem;
+    padding-top: 1rem;
+    background-color: #f8f5ee;
+}
+.tudo{
+    width: 30rem;
+    height: 50rem;
+    border-radius: 10px;
+    background-color: rgb(255, 254, 254);
+}
+img{
+    height: 4rem;
+    width: 5rem;
+    cursor: pointer;
+}
+header{
+    background-color: #f1ede5;
+    border-style: solid;
+    border-color: #85796d;
+    border-radius: 10px;
+    padding: 1px;
+}
+header button{
+    border: none;
+    background-color: transparent;
+    margin-left: -10rem;
+}

@@ -1,0 +1,42 @@
+.logo{
+    width: 200px;
+    height: 130px;
+    padding-top: 10px;
+}
+
+.botoes button{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    padding: 1px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.botoes img{
+    width: 35px;
+    height: 35px;
+    padding: 5px;
+}
+.botoes p{
+    font-size: 12px;
+}
+
+h1{
+    padding-left: 150px;
+    text-align: justify;
+    font-size: 15px;
+    font-weight: 200;
+}
+
+.tudo{
+    width: 30rem;
+    height: 43rem;
+    background-image: url(/img/background.png);
+    border-radius: 10px;
+}
+
+body{
+    padding-left: 45rem;
+    padding-top: 4rem;
+    background-color: #f8f5ee;
+}
