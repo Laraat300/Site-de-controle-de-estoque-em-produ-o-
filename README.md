@@ -8,4 +8,5 @@ O que foi utilizado: HTML, CSS, JavaScript.
 
 O que está terminado ou quase terminado: A página inicial está finalizada e funcional, a página de cadastro de produtos está pronta e funcional permitindo ao usuário colocar as informações do produto e o javascript armazena esses dados (talvez seja necessário fazer ajustes).
 
-vídeo curto do programa rodando: https://github.com/user-attachments/assets/00b67cd4-e144-4870-8b22-edc2190d9ccd
+vídeo curto do programa rodando: 
+https://github.com/user-attachments/assets/00b67cd4-e144-4870-8b22-edc2190d9ccd
